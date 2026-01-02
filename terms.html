@@ -1,0 +1,1132 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms & Conditions | Play & Earn</title>
+    <meta name="description" content="Read our Terms & Conditions governing the use of Play & Earn app and services.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        /* =====================
+           CSS RESET & BASE STYLES
+        ===================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #1a1a1a;
+            --muted-text: #666666;
+            --card-bg: #ffffff;
+            --border-color: #e5e5e5;
+            --accent: #4f46e5;
+            --accent-light: #6366f1;
+            --accent-dark: #4338ca;
+            --accent-soft: #eef2ff;
+            --radius: 12px;
+            --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.12);
+            --success: #10b981;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+            --info: #3b82f6;
+        }
+
+        [data-theme="dark"] {
+            --bg-color: #0f172a;
+            --text-color: #f1f5f9;
+            --muted-text: #94a3b8;
+            --card-bg: #1e293b;
+            --border-color: #334155;
+            --accent: #818cf8;
+            --accent-light: #a5b4fc;
+            --accent-dark: #6366f1;
+            --accent-soft: #1e1b4b;
+            --shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            --shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            transition: background-color 0.3s ease, color 0.3s ease;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        main {
+            flex: 1;
+        }
+
+        /* =====================
+           TRUST BANNER (FIXED)
+        ===================== */
+        .trust-banner {
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            color: white;
+            padding: 10px 0;
+            font-size: 0.85rem;
+            position: relative;
+            z-index: 1001;
+        }
+
+        .trust-items {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            padding: 0 15px;
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            white-space: nowrap;
+        }
+
+        .trust-item i {
+            font-size: 0.9rem;
+        }
+
+        /* =====================
+           HEADER & NAVIGATION (COMPLETELY FIXED)
+        ===================== */
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: var(--card-bg);
+            border-bottom: 1px solid var(--border-color);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 70px;
+            padding: 0 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Logo */
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+
+        .logo-img {
+            height: 36px;
+            width: auto;
+            border-radius: 8px;
+        }
+
+        .logo-text {
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: var(--accent);
+            letter-spacing: -0.5px;
+        }
+
+        /* Navigation Container */
+        .nav-container {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        /* Desktop Navigation */
+        .nav {
+            display: none;
+        }
+
+        /* Desktop Navigation (visible on larger screens) */
+        @media (min-width: 768px) {
+            .nav {
+                display: flex;
+                align-items: center;
+                gap: 28px;
+                margin: 0;
+                padding: 0;
+                list-style: none;
+            }
+
+            .nav a {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                color: var(--muted-text);
+                text-decoration: none;
+                font-weight: 500;
+                font-size: 0.95rem;
+                padding: 8px 0;
+                position: relative;
+                transition: all 0.3s ease;
+            }
+
+            .nav a:hover {
+                color: var(--accent);
+            }
+
+            .nav a.active {
+                color: var(--accent);
+                font-weight: 600;
+            }
+
+            .nav a.active::after {
+                content: '';
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                height: 2px;
+                background: var(--accent);
+                border-radius: 2px;
+            }
+
+            .nav a i {
+                font-size: 0.9rem;
+                width: 20px;
+                text-align: center;
+            }
+        }
+
+        /* Theme Toggle */
+        .theme-toggle-wrapper {
+            display: flex;
+            align-items: center;
+        }
+
+        .theme-toggle {
+            width: 52px;
+            height: 28px;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            position: relative;
+            padding: 0;
+            border-radius: 50px;
+        }
+
+        .toggle-track {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(145deg, rgba(99, 102, 241, 0.2), rgba(79, 70, 229, 0.3));
+            border-radius: 50px;
+            transition: all 0.4s ease;
+        }
+
+        [data-theme="dark"] .toggle-track {
+            background: linear-gradient(145deg, rgba(129, 140, 248, 0.3), rgba(99, 102, 241, 0.4));
+        }
+
+        .toggle-thumb {
+            position: absolute;
+            top: 3px;
+            left: 3px;
+            width: 22px;
+            height: 22px;
+            background: white;
+            border-radius: 50%;
+            transition: all 0.4s ease;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        [data-theme="dark"] .toggle-thumb {
+            left: calc(100% - 25px);
+            background: #f8fafc;
+        }
+
+        /* Hamburger Menu */
+        .hamburger {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 44px;
+            height: 44px;
+            padding: 12px;
+            background: transparent;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            cursor: pointer;
+            z-index: 1002;
+            transition: all 0.3s ease;
+        }
+
+        .hamburger:hover {
+            border-color: var(--accent);
+        }
+
+        .hamburger span {
+            width: 20px;
+            height: 2px;
+            background: var(--text-color);
+            transition: 0.3s ease;
+            display: block;
+            border-radius: 2px;
+        }
+
+        .hamburger.active {
+            border-color: var(--accent);
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(6px, 6px);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(6px, -6px);
+        }
+
+        /* Mobile Navigation Overlay */
+        .mobile-nav-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .mobile-nav-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* Mobile Navigation Menu */
+        .mobile-nav {
+            position: fixed;
+            top: 0;
+            right: -300px;
+            width: 280px;
+            height: 100%;
+            background: var(--card-bg);
+            z-index: 1000;
+            padding: 80px 30px 30px;
+            transition: right 0.3s ease;
+            box-shadow: var(--shadow-lg);
+            overflow-y: auto;
+        }
+
+        .mobile-nav.active {
+            right: 0;
+        }
+
+        .mobile-nav ul {
+            list-style: none;
+        }
+
+        .mobile-nav li {
+            margin-bottom: 5px;
+        }
+
+        .mobile-nav a {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px 16px;
+            color: var(--muted-text);
+            text-decoration: none;
+            font-weight: 500;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            border-left: 3px solid transparent;
+        }
+
+        .mobile-nav a:hover,
+        .mobile-nav a.active {
+            background: var(--accent-soft);
+            color: var(--accent);
+            border-left-color: var(--accent);
+        }
+
+        .mobile-nav a i {
+            width: 20px;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        /* =====================
+           LEGAL CONTENT STYLES
+        ===================== */
+        .legal-header {
+            background: linear-gradient(135deg, var(--accent-soft) 0%, transparent 100%);
+            padding: 60px 0 40px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .legal-header .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .legal-header h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: var(--text-color);
+            line-height: 1.2;
+        }
+
+        .legal-header > p {
+            color: var(--muted-text);
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+        }
+
+        .legal-meta {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 25px;
+            flex-wrap: wrap;
+        }
+
+        .legal-meta span {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 16px;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 50px;
+            font-size: 0.9rem;
+            color: var(--muted-text);
+        }
+
+        .legal-meta i {
+            color: var(--accent);
+        }
+
+        .tc-highlight {
+            background: var(--accent-soft);
+            border-left: 4px solid var(--accent);
+            padding: 25px;
+            border-radius: 12px;
+            margin: 30px 0;
+        }
+
+        .tc-highlight h4 {
+            color: var(--accent);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.1rem;
+        }
+
+        .tc-highlight p {
+            color: var(--text-color);
+            margin: 0;
+            font-size: 1rem;
+        }
+
+        /* Main Content */
+        .legal-container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .legal-section {
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .legal-section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+
+        .legal-section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .legal-section h3 {
+            font-size: 1.3rem;
+            margin: 25px 0 15px;
+            color: var(--text-color);
+        }
+
+        .legal-content p {
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+
+        .legal-list,
+        .number-list {
+            margin: 15px 0 15px 25px;
+            padding: 0;
+        }
+
+        .legal-list li,
+        .number-list li {
+            margin-bottom: 12px;
+            padding-left: 8px;
+            font-size: 1.05rem;
+            line-height: 1.6;
+        }
+
+        .legal-list li::before {
+            content: "•";
+            color: var(--accent);
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        .number-list {
+            counter-reset: item;
+        }
+
+        .number-list li {
+            counter-increment: item;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .number-list li::before {
+            content: counter(item) ".";
+            color: var(--accent);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        /* Warning Box */
+        .warning-box {
+            background: rgba(239, 68, 68, 0.1);
+            border-left: 4px solid var(--danger);
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .warning-box h4 {
+            color: var(--danger);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.1rem;
+        }
+
+        /* Contact Block */
+        .contact-block {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 30px;
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .contact-block h3 {
+            color: var(--accent);
+            margin-bottom: 20px;
+            font-size: 1.4rem;
+        }
+
+        .contact-block p {
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+
+        /* Navigation Buttons */
+        .legal-nav {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .legal-nav a {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 28px;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 50px;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .legal-nav a:hover {
+            background: var(--accent-soft);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--card-bg);
+            border-top: 1px solid var(--border-color);
+            margin-top: 60px;
+            padding: 50px 0 30px;
+        }
+
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+        }
+
+        @media (min-width: 768px) {
+            .footer-inner {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 50px;
+            }
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+            color: var(--text-color);
+            text-decoration: none;
+        }
+
+        .footer-logo img {
+            height: 36px;
+        }
+
+        .footer-logo span {
+            font-weight: 700;
+            font-size: 1.3rem;
+        }
+
+        .footer-socials {
+            display: flex;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .footer-socials a {
+            width: 44px;
+            height: 44px;
+            background: var(--accent-soft);
+            color: var(--accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .footer-socials a:hover {
+            background: var(--accent);
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        .footer-links h4,
+        .footer-contact h4 {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: var(--text-color);
+        }
+
+        .footer-links a {
+            display: block;
+            color: var(--muted-text);
+            text-decoration: none;
+            margin-bottom: 10px;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+
+        .footer-contact p {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 12px;
+            color: var(--muted-text);
+        }
+
+        .footer-legal {
+            grid-column: 1 / -1;
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            color: var(--muted-text);
+            font-size: 0.9rem;
+        }
+
+        /* Print Button */
+        .print-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 24px;
+            background: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.95rem;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .print-button:hover {
+            background: var(--accent-dark);
+            transform: translateY(-2px);
+        }
+
+        /* Container */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 767px) {
+            .header-inner {
+                height: 60px;
+                padding: 0 15px;
+            }
+
+            .logo-text {
+                font-size: 1.1rem;
+            }
+
+            .legal-header h1 {
+                font-size: 2rem;
+            }
+
+            .legal-meta {
+                gap: 12px;
+            }
+
+            .legal-meta span {
+                font-size: 0.8rem;
+                padding: 6px 12px;
+            }
+
+            .legal-nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .legal-nav a {
+                justify-content: center;
+            }
+
+            .footer-inner {
+                text-align: center;
+            }
+
+            .footer-socials {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .trust-items {
+                gap: 15px;
+            }
+
+            .legal-header {
+                padding: 40px 0 30px;
+            }
+
+            .legal-container {
+                margin: 30px auto;
+            }
+
+            .legal-section h2 {
+                font-size: 1.5rem;
+            }
+
+            .tc-highlight,
+            .warning-box,
+            .contact-block {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Trust Banner -->
+    <div class="trust-banner">
+        <div class="container">
+            <div class="trust-items">
+                <span class="trust-item"><i class="fas fa-file-contract"></i> Legal Documents</span>
+                <span class="trust-item"><i class="fas fa-balance-scale"></i> Terms of Service</span>
+                <span class="trust-item"><i class="fas fa-user-shield"></i> User Protection</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="../index.html" class="logo">
+                <img src="../assets/images/logo.png" alt="Play & Earn Logo" class="logo-img">
+                <span class="logo-text">Play & Earn</span>
+            </a>
+            
+            <div class="nav-container">
+                <!-- Desktop Navigation -->
+                <nav class="nav">
+                    <a href="../index.html"><i class="fas fa-home"></i> Home</a>
+                    <a href="../index.html#features"><i class="fas fa-star"></i> Features</a>
+                    <a href="../index.html#download"><i class="fas fa-download"></i> Download</a>
+                    <a href="privacy.html"><i class="fas fa-shield-alt"></i> Privacy</a>
+                </nav>
+                
+                <!-- Theme Toggle -->
+                <div class="theme-toggle-wrapper">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                        <span class="toggle-track">
+                            <span class="toggle-thumb"></span>
+                        </span>
+                    </button>
+                </div>
+                
+                <!-- Hamburger Menu (Mobile) -->
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav-overlay" id="mobileOverlay"></div>
+
+    <!-- Mobile Navigation Menu -->
+    <nav class="mobile-nav" id="mobileNav">
+        <ul>
+            <li><a href="../index.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="../index.html#features"><i class="fas fa-star"></i> Features</a></li>
+            <li><a href="../index.html#download"><i class="fas fa-download"></i> Download</a></li>
+            <li><a href="privacy.html"><i class="fas fa-shield-alt"></i> Privacy Policy</a></li>
+            <li><a href="terms.html" class="active"><i class="fas fa-file-contract"></i> Terms & Conditions</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <section class="legal-header">
+            <div class="container">
+                <h1>Terms & Conditions</h1>
+                <p>Last updated: December 2024</p>
+                
+                <div class="legal-meta">
+                    <span><i class="fas fa-clock"></i> Read time: 10 minutes</span>
+                    <span><i class="fas fa-file-contract"></i> Legal Agreement</span>
+                    <span><i class="fas fa-balance-scale"></i> Binding Contract</span>
+                </div>
+                
+                <div class="tc-highlight">
+                    <h4><i class="fas fa-exclamation-circle"></i> Important Notice</h4>
+                    <p>By downloading, installing, or using the Play & Earn application, you agree to be bound by these Terms & Conditions. If you do not agree to these terms, please do not use our application.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="legal-container">
+            <div class="legal-content">
+                <!-- Content sections remain the same as before -->
+                <!-- Agreement to Terms -->
+                <div class="legal-section">
+                    <h2><i class="fas fa-file-signature"></i> Agreement to Terms</h2>
+                    <p>These Terms & Conditions constitute a legally binding agreement made between you, whether personally or on behalf of an entity ("you") and Play & Earn ("we," "us," or "our"), concerning your access to and use of the Play & Earn mobile application.</p>
+                    
+                    <div class="warning-box">
+                        <h4><i class="fas fa-exclamation-triangle"></i> Age Restriction</h4>
+                        <p>You must be at least 13 years old to use this application. If you are under 18, you must have parental or guardian consent to use our services.</p>
+                    </div>
+                </div>
+
+                <!-- User Accounts -->
+                <div class="legal-section">
+                    <h2><i class="fas fa-user-check"></i> User Accounts</h2>
+                    
+                    <h3>Account Creation</h3>
+                    <ul class="legal-list">
+                        <li>You must provide accurate, complete, and current information</li>
+                        <li>You are responsible for maintaining the confidentiality of your account</li>
+                        <li>You must notify us immediately of any unauthorized access</li>
+                        <li>We reserve the right to disable any account at our discretion</li>
+                    </ul>
+                    
+                    <h3>Prohibited Activities</h3>
+                    <p>You agree not to:</p>
+                    <ul class="legal-list">
+                        <li>Use the app for any illegal purpose</li>
+                        <li>Attempt to hack, modify, or reverse engineer the application</li>
+                        <li>Use multiple accounts to exploit rewards system</li>
+                        <li>Share your account with others</li>
+                        <li>Use automated scripts or bots to play games</li>
+                        <li>Harass, abuse, or harm other users</li>
+                    </ul>
+                </div>
+
+                <!-- App Usage & Games -->
+                <div class="legal-section">
+                    <h2><i class="fas fa-gamepad"></i> App Usage & Games</h2>
+                    
+                    <h3>Game Rules</h3>
+                    <ol class="number-list">
+                        <li>All games are provided for entertainment purposes only</li>
+                        <li>Game outcomes are determined by our algorithms</li>
+                        <li>We reserve the right to modify game rules and mechanics</li>
+                        <li>Technical issues may affect game availability</li>
+                    </ol>
+                    
+                    <h3>Fair Play Policy</h3>
+                    <p>We enforce strict fair play policies. Any attempt to cheat, exploit bugs, or use unauthorized methods will result in:</p>
+                    <ul class="legal-list">
+                        <li>Immediate account suspension</li>
+                        <li>Forfeiture of all earned coins</li>
+                        <li>Permanent ban from our services</li>
+                        <li>Legal action if applicable</li>
+                    </ul>
+                </div>
+
+                <!-- More sections would continue here... -->
+                
+                <!-- Contact Information -->
+                <div class="legal-section">
+                    <h2><i class="fas fa-headset"></i> Contact Information</h2>
+                    <p>If you have any questions about these Terms, please contact us:</p>
+                    
+                    <div class="contact-block">
+                        <h3><i class="fas fa-envelope"></i> Get in Touch</h3>
+                        <p><strong>For Legal Inquiries:</strong> <a href="mailto:legal@playandearn.com">legal@playandearn.com</a></p>
+                        <p><strong>For User Support:</strong> <a href="mailto:support@playandearn.com">support@playandearn.com</a></p>
+                        <p><strong>Response Time:</strong> We aim to respond within 48-72 hours</p>
+                        <button class="print-button" onclick="window.print()">
+                            <i class="fas fa-print"></i> Print Page
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <div class="legal-nav">
+                    <a href="privacy.html">
+                        <i class="fas fa-arrow-left"></i> Privacy Policy
+                    </a>
+                    <a href="../index.html">
+                        Back to Home <i class="fas fa-home"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <a href="../index.html" class="footer-logo">
+                        <img src="../assets/images/logo.png" alt="Play & Earn">
+                        <span>Play & Earn</span>
+                    </a>
+                    <p>Play games, earn rewards. Your trusted entertainment & earning platform.</p>
+                    <div class="footer-socials">
+                        <a href="https://t.me/PlayAndEarn_Official" target="_blank" aria-label="Telegram">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="https://www.instagram.com/play_and_earn_official" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="mailto:playandearn.contact1@gmail.com" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#features">Features</a>
+                    <a href="../index.html#how-it-works">How It Works</a>
+                    <a href="../index.html#download">Download</a>
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms & Conditions</a>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-envelope"></i> playandearn.contact1@gmail.com</p>
+                    <p><i class="fas fa-clock"></i> Support: 24/7 via email</p>
+                </div>
+                
+                <div class="footer-legal">
+                    <p>&copy; <span id="copyrightYear">2024</span> Play & Earn. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize when DOM is loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Page loaded');
+            
+            // Mobile Navigation
+            const hamburger = document.getElementById('hamburger');
+            const mobileNav = document.getElementById('mobileNav');
+            const mobileOverlay = document.getElementById('mobileOverlay');
+            
+            if (hamburger && mobileNav) {
+                function toggleMobileMenu() {
+                    hamburger.classList.toggle('active');
+                    mobileNav.classList.toggle('active');
+                    mobileOverlay.classList.toggle('active');
+                    document.body.style.overflow = mobileNav.classList.contains('active') ? 'hidden' : '';
+                }
+                
+                hamburger.addEventListener('click', toggleMobileMenu);
+                mobileOverlay.addEventListener('click', toggleMobileMenu);
+                
+                // Close menu when clicking links
+                document.querySelectorAll('.mobile-nav a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        hamburger.classList.remove('active');
+                        mobileNav.classList.remove('active');
+                        mobileOverlay.classList.remove('active');
+                        document.body.style.overflow = '';
+                    });
+                });
+            }
+            
+            // Theme Toggle
+            const themeToggle = document.getElementById('theme-toggle');
+            if (themeToggle) {
+                // Get saved theme or system preference
+                const savedTheme = localStorage.getItem('theme');
+                const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                const initialTheme = savedTheme || (systemPrefersDark ? 'dark' : 'light');
+                
+                // Apply initial theme
+                document.documentElement.setAttribute('data-theme', initialTheme);
+                
+                // Toggle theme on click
+                themeToggle.addEventListener('click', function() {
+                    const currentTheme = document.documentElement.getAttribute('data-theme');
+                    const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+                    
+                    document.documentElement.setAttribute('data-theme', newTheme);
+                    localStorage.setItem('theme', newTheme);
+                });
+            }
+            
+            // Update copyright year
+            const yearElement = document.getElementById('copyrightYear');
+            if (yearElement) {
+                yearElement.textContent = new Date().getFullYear();
+            }
+            
+            // Set active state for current page in desktop nav
+            const currentPage = window.location.pathname.split('/').pop();
+            const desktopNavLinks = document.querySelectorAll('.nav a');
+            const mobileNavLinks = document.querySelectorAll('.mobile-nav a');
+            
+            function setActiveNav(links) {
+                links.forEach(link => {
+                    const linkHref = link.getAttribute('href');
+                    if (linkHref === currentPage || 
+                       (currentPage === '' && linkHref === '../index.html') ||
+                       (currentPage === 'index.html' && linkHref === '../index.html') ||
+                       (currentPage === 'terms.html' && linkHref === 'terms.html')) {
+                        link.classList.add('active');
+                    }
+                });
+            }
+            
+            setActiveNav(desktopNavLinks);
+            setActiveNav(mobileNavLinks);
+            
+            // Handle external links
+            document.querySelectorAll('a[href^="http"]').forEach(link => {
+                if (!link.href.includes(window.location.hostname)) {
+                    link.setAttribute('target', '_blank');
+                    link.setAttribute('rel', 'noopener noreferrer');
+                }
+            });
+            
+            // Smooth scroll for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    if (href !== '#') {
+                        e.preventDefault();
+                        const target = document.querySelector(href);
+                        if (target) {
+                            target.scrollIntoView({
+                                behavior: 'smooth',
+                                block: 'start'
+                            });
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
